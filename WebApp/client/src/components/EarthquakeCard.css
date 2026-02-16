@@ -1,0 +1,74 @@
+.earthquake-card {
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  gap: 1rem;
+}
+
+.earthquake-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.magnitude-badge {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #6200ee;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.card-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.card-place {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 0.25rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.card-time {
+  font-size: 0.875rem;
+  color: #666;
+}
+
+.card-arrow {
+  color: #6200ee;
+  font-size: 1.5rem;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .earthquake-card {
+    padding: 0.75rem;
+  }
+  
+  .magnitude-badge {
+    width: 50px;
+    height: 50px;
+    font-size: 1rem;
+  }
+  
+  .card-place {
+    font-size: 0.9rem;
+  }
+}
